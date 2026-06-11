@@ -1,12 +1,12 @@
 # 💫 Hi 👋, I'm Shravani Jadhav
 **Passionate about Artificial Intelligence, Machine Learning, and Building Real-World AI Solutions 🚀**
 
-Email Me 👉 ✉️ **shravanijadhav7517@live.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **shravanijadhav7517@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** AI & Machine Learning Projects
 - 🌱 **I’m currently learning:** Machine Learning, Deep Learning, and Data Science
 - 💬 **Ask me about:** Python, Machine Learning, Tech Support, and Project Development
-- 📫 **How to reach me:** shravanijadhav7517@live.com
+- 📫 **How to reach me:** shravanijadhav7517@gmail.com
 - ⚡ **Fun fact:** I love technology, and technology loves me back!
 
   
