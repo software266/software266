@@ -24,7 +24,7 @@ Email Me 👉 ✉️ **shravanijadhav7517@gmail.com** For Collaboration/Project 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=software266&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=software266&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=software266&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+username=software266&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
 ### ✍️ Random Dev Quote
